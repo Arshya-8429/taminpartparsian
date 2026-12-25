@@ -1,0 +1,8 @@
+node_modules/
+storage/
+.codex-work/
+*.log
+.env
+.env.*
+*.sqlite*
+admin-access.txt
